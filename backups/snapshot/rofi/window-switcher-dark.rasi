@@ -1,0 +1,66 @@
+* {
+  bg: rgba(0, 0, 0, 0.95);
+  fg: #f2f2f2;
+  sel: rgba(87, 172, 245, 0.35);
+  border-col: rgba(255, 255, 255, 0.10);
+  background-color: transparent;
+  text-color: @fg;
+  font: "San Francisco Display 12";
+}
+
+window {
+  fullscreen: true;
+  background-color: @bg;
+  padding: 8% 12%;
+}
+
+mainbox {
+  spacing: 20px;
+}
+
+inputbar {
+  children: [prompt, entry];
+  padding: 14px 18px;
+  border-radius: 10px;
+  background-color: rgba(255,255,255,0.08);
+}
+
+prompt {
+  text: "Ventanas  ";
+  text-color: #cfcfcf;
+}
+
+entry {
+  placeholder: "Buscar ventana...";
+}
+
+listview {
+  columns: 4;
+  lines: 3;
+  spacing: 16px;
+  fixed-columns: true;
+  layout: vertical;
+}
+
+element {
+  orientation: vertical;
+  padding: 20px 12px;
+  border-radius: 12px;
+  background-color: rgba(255,255,255,0.04);
+}
+
+element selected {
+  background-color: @sel;
+  border: 1px;
+  border-color: rgba(87, 172, 245, 0.6);
+}
+
+element-icon {
+  size: 64px;
+  horizontal-align: 0.5;
+}
+
+element-text {
+  horizontal-align: 0.5;
+  margin: 10px 0 0 0;
+}

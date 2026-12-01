@@ -1,0 +1,10 @@
+[Configuration]
+FontName=JetBrains Mono 11
+ColorForeground=#f2f2f2
+ColorBackground=#1e1e1e
+ColorCursor=#f2f2f2
+ColorPalette=#1e1e1e;#ff5f56;#27c93f;#ffbd2e;#57acf5;#ff6ac1;#9aedfe;#f1f1f0;#686868;#ff5f56;#27c93f;#ffbd2e;#57acf5;#ff6ac1;#9aedfe;#ffffff
+ColorUseTheme=FALSE
+BackgroundMode=TERMINAL_BACKGROUND_TRANSPARENT
+BackgroundDarkness=0.82
+ScrollingLines=10000

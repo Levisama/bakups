@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Plank
+Exec=plank
+X-XFCE-Autostart-Override=true
+OnlyShowIn=XFCE;

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Ubuntu Sway Welcome
+Exec=ubuntu-sway-welcome
+Icon=ubuntu-sway.png
+Type=Application
+Terminal=false
+Categories=Settings;
+Hidden=true
+
