@@ -1,0 +1,64 @@
+/* Panel oscuro con texto blanco para legibilidad */
+.xfce4-panel.background {
+  background-color: rgba(41, 41, 46, 0.85);
+  color: #ffffff;
+}
+
+/* Texto blanco solo en controles del panel, no en menús */
+.xfce4-panel button,
+.xfce4-panel button > label,
+.xfce4-panel button box label,
+.xfce4-panel .tasklist .toggle label,
+.xfce4-panel #clock-button label,
+.xfce4-panel #pulseaudio-button label {
+  color: #ffffff;
+}
+
+.xfce4-panel button:hover {
+  background-image: none;
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.xfce4-panel button:checked,
+.xfce4-panel button:active,
+.xfce4-panel .tasklist .toggle:checked,
+.xfce4-panel .tasklist .toggle:active {
+  background-image: none;
+  background-color: rgba(87, 172, 245, 0.35);
+  color: #ffffff;
+}
+
+.xfce4-panel button:checked label,
+.xfce4-panel button:active label,
+.xfce4-panel .tasklist .toggle:checked label,
+.xfce4-panel .tasklist .toggle:active label,
+.xfce4-panel .tasklist .toggle:checked box label,
+.xfce4-panel .tasklist .toggle:active box label {
+  color: #ffffff;
+}
+
+/* Menús contextuales: oscuros y legibles */
+.xfce4-panel menu,
+window.xfce4-panel menu,
+menu {
+  background-color: #2b2b30;
+  color: #f2f2f2;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.xfce4-panel menu menuitem,
+.xfce4-panel menu menuitem label,
+window.xfce4-panel menu menuitem,
+window.xfce4-panel menu menuitem label,
+menu menuitem,
+menu menuitem label {
+  color: #f2f2f2;
+}
+
+.xfce4-panel menu menuitem:hover,
+.xfce4-panel menu menuitem:hover label,
+menu menuitem:hover,
+menu menuitem:hover label {
+  background-color: rgba(87, 172, 245, 0.35);
+  color: #ffffff;
+}

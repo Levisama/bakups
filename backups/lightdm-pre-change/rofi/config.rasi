@@ -1,0 +1,8 @@
+configuration {
+  modi: "drun,run,window";
+  show-icons: true;
+  display-drun: "Search";
+  drun-display-format: "{name}";
+  font: "San Francisco Display 12";
+}
+@theme "spotlight-dark"

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Picom
+Exec=picom --config /home/levi/.config/picom/picom.conf
+X-XFCE-Autostart-Override=true
+OnlyShowIn=XFCE;
